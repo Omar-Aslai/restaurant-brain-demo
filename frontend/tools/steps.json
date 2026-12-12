@@ -1,0 +1,82 @@
+[
+ {
+  "label": "font",
+  "js": "document.fonts.ready.then(()=>1)",
+  "wait": 0.5,
+  "shot": "01-home"
+ },
+ {
+  "js": "__brain.ask(\"What are our opening hours? Are we open on Mondays?\",{qid:'q1'}).then(()=>1)",
+  "wait": 1.0,
+  "shot": "q01"
+ },
+ {
+  "js": "__brain.ask(\"How much does the chicken burrito cost?\",{qid:'q2'}).then(()=>1)",
+  "wait": 1.0,
+  "shot": "q02"
+ },
+ {
+  "js": "__brain.ask(\"How many orders did we get last week?\",{qid:'q3'}).then(()=>1)",
+  "wait": 1.0,
+  "shot": "q03"
+ },
+ {
+  "js": "__brain.ask(\"What was our total revenue last week?\",{qid:'q4'}).then(()=>1)",
+  "wait": 1.0,
+  "shot": "q04"
+ },
+ {
+  "js": "__brain.ask(\"What was our busiest day last week?\",{qid:'q5'}).then(()=>1)",
+  "wait": 1.0,
+  "shot": "q05"
+ },
+ {
+  "js": "__brain.ask(\"What was our slowest day last week?\",{qid:'q6'}).then(()=>1)",
+  "wait": 1.0,
+  "shot": "q06"
+ },
+ {
+  "js": "__brain.ask(\"What was our average amount per order last week?\",{qid:'q7'}).then(()=>1)",
+  "wait": 1.0,
+  "shot": "q07"
+ },
+ {
+  "js": "__brain.ask(\"What was our best-selling item last week?\",{qid:'q8'}).then(()=>1)",
+  "wait": 1.0,
+  "shot": "q08"
+ },
+ {
+  "js": "__brain.ask(\"How many staff do we have, and in what roles?\",{qid:'q9'}).then(()=>1)",
+  "wait": 1.0,
+  "shot": "q09"
+ },
+ {
+  "js": "__brain.ask(\"What are customers saying in recent reviews?\",{qid:'q10'}).then(()=>1)",
+  "wait": 1.0,
+  "shot": "q10"
+ },
+ {
+  "js": "document.querySelector('[data-edge=e1]').click();new Promise(r=>setTimeout(r,2600)).then(()=>1)",
+  "wait": 0.8,
+  "shot": "e-not-collected"
+ },
+ {
+  "js": "document.querySelector('[data-edge=e5]').click();new Promise(r=>setTimeout(r,3400)).then(()=>1)",
+  "wait": 0.8,
+  "shot": "e-timeout"
+ },
+ {
+  "js": "document.querySelector('[data-edge=e4]').click();new Promise(r=>setTimeout(r,2600)).then(()=>1)",
+  "wait": 0.8,
+  "shot": "e-not-allowed"
+ },
+ {
+  "js": "document.querySelector('#coverageBtn').click();1",
+  "wait": 0.6,
+  "shot": "coverage-sheet"
+ },
+ {
+  "label": "errors",
+  "js": "document.querySelectorAll('.msg-a').length + ' answers, overflow:' + [...document.querySelectorAll('.viz,.state,.bubble,.ans-text')].filter(e=>e.scrollWidth>e.clientWidth+1).length"
+ }
+]

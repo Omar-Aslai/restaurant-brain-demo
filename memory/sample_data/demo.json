@@ -1,0 +1,27 @@
+{
+  "_note": "Made-up test data. Not a real restaurant.",
+  "name": "Demo Taqueria",
+  "hours": "Tuesday to Sunday, 11am to 9pm. Closed Mondays.",
+  "menu_items": [
+    {"name": "Carne asada taco", "price": 4.50},
+    {"name": "Chicken burrito", "price": 11.00},
+    {"name": "Horchata", "price": 3.50}
+  ],
+  "sales_last_week": [
+    {"day": "Tuesday", "orders": 82, "revenue": 1240.00},
+    {"day": "Wednesday", "orders": 90, "revenue": 1365.50},
+    {"day": "Thursday", "orders": 105, "revenue": 1602.00},
+    {"day": "Friday", "orders": 168, "revenue": 2588.75},
+    {"day": "Saturday", "orders": 201, "revenue": 3104.00},
+    {"day": "Sunday", "orders": 140, "revenue": 2150.25}
+  ],
+  "top_sellers_last_week": ["Carne asada taco", "Chicken burrito", "Horchata"],
+  "staff": [
+    {"role": "Cook", "count": 3},
+    {"role": "Cashier", "count": 2}
+  ],
+  "recent_reviews": [
+    {"rating": 5, "text": "Best tacos in the neighborhood."},
+    {"rating": 3, "text": "Good food but the wait on Saturday was long."}
+  ]
+}
